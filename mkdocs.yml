@@ -1,0 +1,142 @@
+site_name: Software Evolution & Maintenance
+site_description: An interactive course textbook by Prof. Robertas Damaševičius
+site_url: https://damarobe.github.io/software-maintenance-wiki/
+repo_url: https://github.com/damarobe/software-maintenance-wiki
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  font: false
+  palette:
+  - scheme: default
+    primary: indigo
+    accent: teal
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark theme
+  - scheme: slate
+    primary: indigo
+    accent: teal
+    toggle:
+      icon: material/weather-sunny
+      name: Switch to light theme
+  features:
+  - navigation.tabs
+  - navigation.sections
+  - navigation.top
+  - navigation.footer
+  - search.suggest
+  - search.highlight
+  - content.code.copy
+plugins:
+- search
+- autorefs
+markdown_extensions:
+- admonition
+- attr_list
+- md_in_html
+- tables
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.arithmatex:
+    generic: true
+- toc
+extra_css:
+- assets/css/course.css
+extra_javascript:
+- assets/js/course.js
+- assets/js/math.js
+- https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+- https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js
+- assets/js/diagrams.js
+nav:
+- Start here: index.md
+- Course:
+  - Syllabus: syllabus.md
+  - Learning outcomes: learning-outcomes.md
+- Chapters:
+  - 01 Technical debt and software maintenance: lectures/lecture-01.md
+  - 02 Legacy systems and modernization: lectures/lecture-02.md
+  - 03 Software evolution and Lehman’s laws: lectures/lecture-03.md
+  - 04 Software quality evaluation and metrics: lectures/lecture-04.md
+  - 05 Object- and service-oriented metrics: lectures/lecture-05.md
+  - 06 Code smells and refactoring: lectures/lecture-06.md
+  - 07 Anti-patterns and structural recovery: lectures/lecture-07.md
+  - 08 Maintenance processes and lifecycle models: lectures/lecture-08.md
+  - 09 Configuration management and version control: lectures/lecture-09.md
+  - 10 Program understanding and software visualization: lectures/lecture-10.md
+  - 11 Software reviews and inspections: lectures/lecture-11.md
+  - 12 Sustainability in software maintenance: lectures/lecture-12.md
+- Concepts:
+  - Index: concepts/index.md
+  - Knowledge graph: graph.md
+  - Technical Debt: concepts/technical-debt.md
+  - Maintenance Types: concepts/maintenance-types.md
+  - Predictive Maintenance: concepts/predictive-maintenance.md
+  - Legacy System: concepts/legacy-system.md
+  - Wrapping: concepts/wrapping.md
+  - Migration: concepts/migration.md
+  - Software Evolution: concepts/software-evolution.md
+  - Lehman Laws: concepts/lehman-laws.md
+  - E Type: concepts/e-type.md
+  - Quality Model: concepts/quality-model.md
+  - Cyclomatic Complexity: concepts/cyclomatic-complexity.md
+  - Halstead: concepts/halstead.md
+  - Availability: concepts/availability.md
+  - Ck Metrics: concepts/ck-metrics.md
+  - Coupling: concepts/coupling.md
+  - Cohesion: concepts/cohesion.md
+  - Maintainability Index: concepts/maintainability-index.md
+  - Service Cohesion: concepts/service-cohesion.md
+  - Code Smell: concepts/code-smell.md
+  - Refactoring: concepts/refactoring.md
+  - Feature Envy: concepts/feature-envy.md
+  - Anti Pattern: concepts/anti-pattern.md
+  - Blob: concepts/blob.md
+  - Spaghetti Code: concepts/spaghetti-code.md
+  - Maintenance Process: concepts/maintenance-process.md
+  - Staged Model: concepts/staged-model.md
+  - Impact Analysis: concepts/impact-analysis.md
+  - Configuration Item: concepts/configuration-item.md
+  - Baseline: concepts/baseline.md
+  - Change Control: concepts/change-control.md
+  - Version Control: concepts/version-control.md
+  - Program Understanding: concepts/program-understanding.md
+  - Mental Model: concepts/mental-model.md
+  - Program Slicing: concepts/program-slicing.md
+  - Review: concepts/review.md
+  - Inspection: concepts/inspection.md
+  - Defect Density: concepts/defect-density.md
+  - Sustainability: concepts/sustainability.md
+  - Accidental Complexity: concepts/accidental-complexity.md
+  - Software Carbon Intensity: concepts/software-carbon-intensity.md
+- Practice:
+  - Laboratories:
+    - Overview: tutorials/index.md
+    - Debt: tutorials/debt.md
+    - Migration: tutorials/migration.md
+    - Evolution: tutorials/evolution.md
+    - Availability: tutorials/availability.md
+    - Coupling: tutorials/coupling.md
+    - Refactoring: tutorials/refactoring.md
+    - Process: tutorials/process.md
+    - Slice: tutorials/slice.md
+    - Review: tutorials/review.md
+    - Carbon: tutorials/carbon.md
+  - Animations: animations/index.md
+  - Exercises: exercises/index.md
+  - Quizzes: quizzes/index.md
+- Sources:
+  - Editorial audit: audit.md
+  - References: references.md
+  - Lecture 1: sources/lecture-01.md
+  - Lecture 2: sources/lecture-02.md
+  - Lecture 3: sources/lecture-03.md
+  - Lecture 4: sources/lecture-04.md
+  - Lecture 5: sources/lecture-05.md
+  - Lecture 6: sources/lecture-06.md
+  - Lecture 7: sources/lecture-07.md
+  - Lecture 8: sources/lecture-08.md
+  - Lecture 9: sources/lecture-09.md
+  - Lecture 10: sources/lecture-10.md
+  - Lecture 11: sources/lecture-11.md
+  - Lecture 12: sources/lecture-12.md

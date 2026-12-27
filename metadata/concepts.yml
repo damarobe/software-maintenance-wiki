@@ -1,0 +1,446 @@
+- id: technical-debt
+  label: Technical Debt
+  definition: Future change obligations and additional effort associated with inadequate
+    technical choices or deferred technical work.
+  introduced_in: 1
+  applied_in: &id001
+  - 2
+  - 3
+  - 6
+  - 7
+  - 8
+  - 12
+  related:
+  - maintenance-types
+  - predictive-maintenance
+  url: concepts/technical-debt/
+- id: maintenance-types
+  label: Maintenance Types
+  definition: Corrective, adaptive, perfective, and preventive categories distinguish
+    the primary purpose of a modification.
+  introduced_in: 1
+  applied_in: *id001
+  related:
+  - technical-debt
+  - predictive-maintenance
+  url: concepts/maintenance-types/
+- id: predictive-maintenance
+  label: Predictive Maintenance
+  definition: Use of observations to estimate future maintenance needs before a problem
+    becomes operationally disruptive.
+  introduced_in: 1
+  applied_in: *id001
+  related:
+  - technical-debt
+  - maintenance-types
+  url: concepts/predictive-maintenance/
+- id: legacy-system
+  label: Legacy System
+  definition: A valuable existing sociotechnical system whose continued use and change
+    are constrained by its accumulated history.
+  introduced_in: 2
+  applied_in: &id002
+  - 8
+  - 10
+  - 12
+  related:
+  - wrapping
+  - migration
+  url: concepts/legacy-system/
+- id: wrapping
+  label: Wrapping
+  definition: Providing a new interface that translates requests and responses around
+    an existing implementation.
+  introduced_in: 2
+  applied_in: *id002
+  related:
+  - legacy-system
+  - migration
+  url: concepts/wrapping/
+- id: migration
+  label: Migration
+  definition: Moving software or data to another platform or environment while validating
+    required behavior and meaning.
+  introduced_in: 2
+  applied_in: *id002
+  related:
+  - legacy-system
+  - wrapping
+  url: concepts/migration/
+- id: software-evolution
+  label: Software Evolution
+  definition: The sustained process by which a software system and its environment
+    change together.
+  introduced_in: 3
+  applied_in: &id003
+  - 8
+  - 12
+  related:
+  - lehman-laws
+  - e-type
+  url: concepts/software-evolution/
+- id: lehman-laws
+  label: Lehman Laws
+  definition: Eight empirical generalizations about the evolution of E-type software,
+    interpreted within their domain and assumptions.
+  introduced_in: 3
+  applied_in: *id003
+  related:
+  - software-evolution
+  - e-type
+  url: concepts/lehman-laws/
+- id: e-type
+  label: E Type
+  definition: A system embedded in a real-world activity whose needs and environment
+    evolve.
+  introduced_in: 3
+  applied_in: *id003
+  related:
+  - software-evolution
+  - lehman-laws
+  url: concepts/e-type/
+- id: quality-model
+  label: Quality Model
+  definition: A structured set of characteristics used to define and assess quality
+    for a stated context.
+  introduced_in: 4
+  applied_in: &id004
+  - 5
+  - 6
+  - 11
+  - 12
+  related:
+  - cyclomatic-complexity
+  - halstead
+  - availability
+  url: concepts/quality-model/
+- id: cyclomatic-complexity
+  label: Cyclomatic Complexity
+  definition: A control-flow graph measure of independent structural paths; for a
+    single connected routine, E−N+2.
+  introduced_in: 4
+  applied_in: *id004
+  related:
+  - quality-model
+  - halstead
+  - availability
+  url: concepts/cyclomatic-complexity/
+- id: halstead
+  label: Halstead
+  definition: A family of token-count metrics based on distinct and total operators
+    and operands.
+  introduced_in: 4
+  applied_in: *id004
+  related:
+  - quality-model
+  - cyclomatic-complexity
+  - availability
+  url: concepts/halstead/
+- id: availability
+  label: Availability
+  definition: The extent to which a service is ready for required use, under an explicit
+    service definition and observation window.
+  introduced_in: 4
+  applied_in: *id004
+  related:
+  - quality-model
+  - cyclomatic-complexity
+  - halstead
+  url: concepts/availability/
+- id: ck-metrics
+  label: Ck Metrics
+  definition: The WMC, DIT, NOC, CBO, RFC, and LCOM family for characterizing object-oriented
+    design.
+  introduced_in: 5
+  applied_in: &id005
+  - 6
+  - 7
+  - 12
+  related:
+  - coupling
+  - cohesion
+  - maintainability-index
+  - service-cohesion
+  url: concepts/ck-metrics/
+- id: coupling
+  label: Coupling
+  definition: Dependence between software elements, measured using an explicitly defined
+    relationship and counting convention.
+  introduced_in: 5
+  applied_in: *id005
+  related:
+  - ck-metrics
+  - cohesion
+  - maintainability-index
+  - service-cohesion
+  url: concepts/coupling/
+- id: cohesion
+  label: Cohesion
+  definition: The extent to which the elements of a unit contribute to a coherent
+    responsibility.
+  introduced_in: 5
+  applied_in: *id005
+  related:
+  - ck-metrics
+  - coupling
+  - maintainability-index
+  - service-cohesion
+  url: concepts/cohesion/
+- id: maintainability-index
+  label: Maintainability Index
+  definition: A composite structural indicator whose formula and scale must be specified
+    before comparison.
+  introduced_in: 5
+  applied_in: *id005
+  related:
+  - ck-metrics
+  - coupling
+  - cohesion
+  - service-cohesion
+  url: concepts/maintainability-index/
+- id: service-cohesion
+  label: Service Cohesion
+  definition: Coherence of service responsibilities; endpoint and operation usage
+    ratios offer only partial evidence.
+  introduced_in: 5
+  applied_in: *id005
+  related:
+  - ck-metrics
+  - coupling
+  - cohesion
+  - maintainability-index
+  url: concepts/service-cohesion/
+- id: code-smell
+  label: Code Smell
+  definition: A surface symptom suggesting a possible deeper design or maintenance
+    problem.
+  introduced_in: 6
+  applied_in: &id006
+  - 7
+  - 10
+  - 11
+  - 12
+  related:
+  - refactoring
+  - feature-envy
+  url: concepts/code-smell/
+- id: refactoring
+  label: Refactoring
+  definition: Changing internal structure while preserving externally observable behavior
+    within the intended contract.
+  introduced_in: 6
+  applied_in: *id006
+  related:
+  - code-smell
+  - feature-envy
+  url: concepts/refactoring/
+- id: feature-envy
+  label: Feature Envy
+  definition: A symptom in which behavior depends excessively on another object’s
+    data rather than its own responsibility.
+  introduced_in: 6
+  applied_in: *id006
+  related:
+  - code-smell
+  - refactoring
+  url: concepts/feature-envy/
+- id: anti-pattern
+  label: Anti Pattern
+  definition: A recurring apparently useful solution that leads to adverse consequences,
+    described with context and a recovery path.
+  introduced_in: 7
+  applied_in: &id007
+  - 12
+  related:
+  - blob
+  - spaghetti-code
+  url: concepts/anti-pattern/
+- id: blob
+  label: Blob
+  definition: A concentration of many responsibilities in one dominant object, often
+    surrounded by passive data objects.
+  introduced_in: 7
+  applied_in: *id007
+  related:
+  - anti-pattern
+  - spaghetti-code
+  url: concepts/blob/
+- id: spaghetti-code
+  label: Spaghetti Code
+  definition: Entangled control flow and responsibilities that obstruct local reasoning
+    and change.
+  introduced_in: 7
+  applied_in: *id007
+  related:
+  - anti-pattern
+  - blob
+  url: concepts/spaghetti-code/
+- id: maintenance-process
+  label: Maintenance Process
+  definition: The controlled activities through which a reported need becomes a verified
+    and released modification.
+  introduced_in: 8
+  applied_in: &id008
+  - 9
+  - 11
+  - 12
+  related:
+  - staged-model
+  - impact-analysis
+  url: concepts/maintenance-process/
+- id: staged-model
+  label: Staged Model
+  definition: A lifecycle view distinguishing active evolution, servicing, phase-out,
+    and closure.
+  introduced_in: 8
+  applied_in: *id008
+  related:
+  - maintenance-process
+  - impact-analysis
+  url: concepts/staged-model/
+- id: impact-analysis
+  label: Impact Analysis
+  definition: Investigation of the artifacts, behavior, dependencies, and risks potentially
+    affected by a proposed change.
+  introduced_in: 8
+  applied_in: *id008
+  related:
+  - maintenance-process
+  - staged-model
+  url: concepts/impact-analysis/
+- id: configuration-item
+  label: Configuration Item
+  definition: An artifact identified and controlled as part of a system’s configuration.
+  introduced_in: 9
+  applied_in: &id009
+  - 10
+  - 11
+  related:
+  - baseline
+  - change-control
+  - version-control
+  url: concepts/configuration-item/
+- id: baseline
+  label: Baseline
+  definition: An agreed reference configuration subject to defined change control.
+  introduced_in: 9
+  applied_in: *id009
+  related:
+  - configuration-item
+  - change-control
+  - version-control
+  url: concepts/baseline/
+- id: change-control
+  label: Change Control
+  definition: Evaluation and authorization of proposed modifications, including their
+    rationale and acceptance evidence.
+  introduced_in: 9
+  applied_in: *id009
+  related:
+  - configuration-item
+  - baseline
+  - version-control
+  url: concepts/change-control/
+- id: version-control
+  label: Version Control
+  definition: Recording and managing artifact histories, differences, and integration
+    of parallel changes.
+  introduced_in: 9
+  applied_in: *id009
+  related:
+  - configuration-item
+  - baseline
+  - change-control
+  url: concepts/version-control/
+- id: program-understanding
+  label: Program Understanding
+  definition: Constructing and refining a task-relevant mental model of program behavior
+    and structure.
+  introduced_in: 10
+  applied_in: &id010
+  - 11
+  related:
+  - mental-model
+  - program-slicing
+  url: concepts/program-understanding/
+- id: mental-model
+  label: Mental Model
+  definition: An internal representation used to explain and predict how a system
+    works.
+  introduced_in: 10
+  applied_in: *id010
+  related:
+  - program-understanding
+  - program-slicing
+  url: concepts/mental-model/
+- id: program-slicing
+  label: Program Slicing
+  definition: Selecting program statements relevant to a specified value or effect
+    at a program point.
+  introduced_in: 10
+  applied_in: *id010
+  related:
+  - program-understanding
+  - mental-model
+  url: concepts/program-slicing/
+- id: review
+  label: Review
+  definition: Examination of an artifact to identify defects, assess suitability,
+    or share knowledge without requiring execution.
+  introduced_in: 11
+  applied_in: &id011
+  - 12
+  related:
+  - inspection
+  - defect-density
+  url: concepts/review/
+- id: inspection
+  label: Inspection
+  definition: A structured review with defined roles, preparation, defect recording,
+    rework, and follow-up.
+  introduced_in: 11
+  applied_in: *id011
+  related:
+  - review
+  - defect-density
+  url: concepts/inspection/
+- id: defect-density
+  label: Defect Density
+  definition: Confirmed defects per specified unit of artifact size; interpretation
+    depends on detection and counting procedures.
+  introduced_in: 11
+  applied_in: *id011
+  related:
+  - review
+  - inspection
+  url: concepts/defect-density/
+- id: sustainability
+  label: Sustainability
+  definition: The ability to sustain useful software and its supporting resources
+    over time across multiple dimensions.
+  introduced_in: 12
+  applied_in: &id012 []
+  related:
+  - accidental-complexity
+  - software-carbon-intensity
+  url: concepts/sustainability/
+- id: accidental-complexity
+  label: Accidental Complexity
+  definition: Complexity introduced by a chosen solution or technology rather than
+    required by the underlying problem.
+  introduced_in: 12
+  applied_in: *id012
+  related:
+  - sustainability
+  - software-carbon-intensity
+  url: concepts/accidental-complexity/
+- id: software-carbon-intensity
+  label: Software Carbon Intensity
+  definition: Operational plus allocated embodied emissions per functional unit, with
+    explicit boundaries and units.
+  introduced_in: 12
+  applied_in: *id012
+  related:
+  - sustainability
+  - accidental-complexity
+  url: concepts/software-carbon-intensity/

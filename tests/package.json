@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node component_check.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.3.0"
+  }
+}

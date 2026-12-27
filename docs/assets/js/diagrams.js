@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{if(window.mermaid){document.querySelectorAll("code.language-mermaid").forEach(el=>{const box=document.createElement("div");box.className="mermaid";box.textContent=el.textContent;el.parentElement.replaceWith(box)});mermaid.initialize({startOnLoad:false,securityLevel:"strict"});mermaid.run();}});

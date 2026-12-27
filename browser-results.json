@@ -1,0 +1,5 @@
+{
+  "status": "not_executed",
+  "reason": "Browser executable unavailable; download denied; separate cloud browser could not connect to local preview. See VALIDATION.md.",
+  "visual_and_mobile_testing_passed": false
+}

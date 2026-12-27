@@ -1,0 +1,50 @@
+[
+  [
+    "It is preventive because the patch is scheduled.",
+    "It is adaptive because the users have not encountered the defect."
+  ],
+  [
+    "Yes; moving to cloud hosting removes internal design defects.",
+    "Yes; a new infrastructure provider establishes test coverage."
+  ],
+  [
+    "Yes; any increasing curve validates the law.",
+    "Yes; linear curves demonstrate organizational stability."
+  ],
+  [
+    "Yes; each loop iteration adds another independent structural path.",
+    "Yes; complexity is the total number of runtime paths."
+  ],
+  [
+    "Yes; usage proves every endpoint serves one business purpose.",
+    "Only if the service has fewer than ten endpoints."
+  ],
+  [
+    "Yes; every method above 30 lines violates correctness.",
+    "Yes; splitting it automatically preserves all behavior."
+  ],
+  [
+    "The name establishes the exact cost of replacement.",
+    "Every recognized anti-pattern requires immediate full replacement."
+  ],
+  [
+    "It does not; emergency fixes never affect future releases.",
+    "Only financial changes need configuration records."
+  ],
+  [
+    "Yes; source revision determines every dependency and environment.",
+    "Yes; a tag proves that all tests passed."
+  ],
+  [
+    "Yes; an absent trace entry proves dead code.",
+    "Yes; one successful execution covers all possible inputs."
+  ],
+  [
+    "Yes; inspection is a complete proof of correctness.",
+    "Yes; experienced reviewers never miss defects."
+  ],
+  [
+    "No; lower intensity always means lower total emissions.",
+    "No; transaction volume does not affect emissions."
+  ]
+]

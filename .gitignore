@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+site/
+.cache/
+.cache-conversion/
+*.pdf
+*.pptx
+*.ppt
+*.zip
+.DS_Store

@@ -1,0 +1,9 @@
+{
+  "html_pages": 86,
+  "source_lectures": 12,
+  "source_slides": 529,
+  "graph_nodes": 62,
+  "graph_edges": 178,
+  "errors": [],
+  "checks": "Built local paths and fragments, graph targets, slide coverage, PDF exclusion. External URLs are not exhaustively tested."
+}

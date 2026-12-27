@@ -1,0 +1,27 @@
+{
+  "type": "jsdom functional tests — not visual browser validation",
+  "checks": [
+    "debt: controls",
+    "Debt expected values and zero interest",
+    "migration: controls",
+    "evolution: controls",
+    "availability: controls",
+    "Availability 99%",
+    "coupling: controls",
+    "Coupling equations and invalid ratios",
+    "refactoring: controls",
+    "Refactoring at boundary",
+    "process: controls",
+    "Failed test blocks release",
+    "slice: controls",
+    "Backward slicing",
+    "review: controls",
+    "carbon: controls",
+    "SCI equation and zero functional units",
+    "All 12 quizzes render and respond",
+    "Numerical, matching, true/false correct answers",
+    "Completion stored and restored",
+    "Graph search and project-site URL resolution"
+  ],
+  "passed": true
+}

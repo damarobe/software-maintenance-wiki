@@ -1,0 +1,44 @@
+# Concept encyclopedia
+
+Definitions use stable concept identifiers. Each page links to its introducing chapter, applications, and practice.
+
+- [Technical Debt](technical-debt.md) — Future change obligations and additional effort associated with inadequate technical choices or deferred technical work.
+- [Maintenance Types](maintenance-types.md) — Corrective, adaptive, perfective, and preventive categories distinguish the primary purpose of a modification.
+- [Predictive Maintenance](predictive-maintenance.md) — Use of observations to estimate future maintenance needs before a problem becomes operationally disruptive.
+- [Legacy System](legacy-system.md) — A valuable existing sociotechnical system whose continued use and change are constrained by its accumulated history.
+- [Wrapping](wrapping.md) — Providing a new interface that translates requests and responses around an existing implementation.
+- [Migration](migration.md) — Moving software or data to another platform or environment while validating required behavior and meaning.
+- [Software Evolution](software-evolution.md) — The sustained process by which a software system and its environment change together.
+- [Lehman Laws](lehman-laws.md) — Eight empirical generalizations about the evolution of E-type software, interpreted within their domain and assumptions.
+- [E Type](e-type.md) — A system embedded in a real-world activity whose needs and environment evolve.
+- [Quality Model](quality-model.md) — A structured set of characteristics used to define and assess quality for a stated context.
+- [Cyclomatic Complexity](cyclomatic-complexity.md) — A control-flow graph measure of independent structural paths; for a single connected routine, E−N+2.
+- [Halstead](halstead.md) — A family of token-count metrics based on distinct and total operators and operands.
+- [Availability](availability.md) — The extent to which a service is ready for required use, under an explicit service definition and observation window.
+- [Ck Metrics](ck-metrics.md) — The WMC, DIT, NOC, CBO, RFC, and LCOM family for characterizing object-oriented design.
+- [Coupling](coupling.md) — Dependence between software elements, measured using an explicitly defined relationship and counting convention.
+- [Cohesion](cohesion.md) — The extent to which the elements of a unit contribute to a coherent responsibility.
+- [Maintainability Index](maintainability-index.md) — A composite structural indicator whose formula and scale must be specified before comparison.
+- [Service Cohesion](service-cohesion.md) — Coherence of service responsibilities; endpoint and operation usage ratios offer only partial evidence.
+- [Code Smell](code-smell.md) — A surface symptom suggesting a possible deeper design or maintenance problem.
+- [Refactoring](refactoring.md) — Changing internal structure while preserving externally observable behavior within the intended contract.
+- [Feature Envy](feature-envy.md) — A symptom in which behavior depends excessively on another object’s data rather than its own responsibility.
+- [Anti Pattern](anti-pattern.md) — A recurring apparently useful solution that leads to adverse consequences, described with context and a recovery path.
+- [Blob](blob.md) — A concentration of many responsibilities in one dominant object, often surrounded by passive data objects.
+- [Spaghetti Code](spaghetti-code.md) — Entangled control flow and responsibilities that obstruct local reasoning and change.
+- [Maintenance Process](maintenance-process.md) — The controlled activities through which a reported need becomes a verified and released modification.
+- [Staged Model](staged-model.md) — A lifecycle view distinguishing active evolution, servicing, phase-out, and closure.
+- [Impact Analysis](impact-analysis.md) — Investigation of the artifacts, behavior, dependencies, and risks potentially affected by a proposed change.
+- [Configuration Item](configuration-item.md) — An artifact identified and controlled as part of a system’s configuration.
+- [Baseline](baseline.md) — An agreed reference configuration subject to defined change control.
+- [Change Control](change-control.md) — Evaluation and authorization of proposed modifications, including their rationale and acceptance evidence.
+- [Version Control](version-control.md) — Recording and managing artifact histories, differences, and integration of parallel changes.
+- [Program Understanding](program-understanding.md) — Constructing and refining a task-relevant mental model of program behavior and structure.
+- [Mental Model](mental-model.md) — An internal representation used to explain and predict how a system works.
+- [Program Slicing](program-slicing.md) — Selecting program statements relevant to a specified value or effect at a program point.
+- [Review](review.md) — Examination of an artifact to identify defects, assess suitability, or share knowledge without requiring execution.
+- [Inspection](inspection.md) — A structured review with defined roles, preparation, defect recording, rework, and follow-up.
+- [Defect Density](defect-density.md) — Confirmed defects per specified unit of artifact size; interpretation depends on detection and counting procedures.
+- [Sustainability](sustainability.md) — The ability to sustain useful software and its supporting resources over time across multiple dimensions.
+- [Accidental Complexity](accidental-complexity.md) — Complexity introduced by a chosen solution or technology rather than required by the underlying problem.
+- [Software Carbon Intensity](software-carbon-intensity.md) — Operational plus allocated embodied emissions per functional unit, with explicit boundaries and units.

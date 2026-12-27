@@ -1,0 +1,74 @@
+[
+  {
+    "lecture": 1,
+    "filename": "Lecture 1. [Introduction into software maintenance] (2026).pdf",
+    "slides": 40,
+    "sha256": "98b09156f1e07110f7845397f620f49f643ffff4668c09d40655bb6bed872126"
+  },
+  {
+    "lecture": 2,
+    "filename": "Lecture 2. Legacy Software (2026).pdf",
+    "slides": 67,
+    "sha256": "b96a34d7cfaf208f6cbf71eafac5e4336d03621238644896745f38cd8b530b11"
+  },
+  {
+    "lecture": 3,
+    "filename": "Lecture 3. Software evolution (2026).pdf",
+    "slides": 44,
+    "sha256": "734f65c552dbeb01ceb28605213aeb47c95688a5839eed81c8dd704dab33199a"
+  },
+  {
+    "lecture": 4,
+    "filename": "Lecture 4. Software quality evaluation and metrics (2025).pdf",
+    "slides": 33,
+    "sha256": "e5932083f00128df8369534f61c973d145cdc2ca6706f57240781dfbe1fb83df"
+  },
+  {
+    "lecture": 5,
+    "filename": "Lecture 5. Object oriented software metrics (2026).pdf",
+    "slides": 40,
+    "sha256": "b4b5271dcef82d6b84c6fab8795a007f3f97844d31dd924d3fe9856a3830be2c"
+  },
+  {
+    "lecture": 6,
+    "filename": "Lecture 6. Software Smells (2026).pdf",
+    "slides": 37,
+    "sha256": "bbd214f868b9f1c8fec4c286d92aa315b02932e934f7688fa10e749940562da7"
+  },
+  {
+    "lecture": 7,
+    "filename": "Lecture 7. Anti-patterns (2026).pdf",
+    "slides": 45,
+    "sha256": "b756416b9bd4987d6d694417164bdd4bdab4c6f2d2386a7eba163011f0f6af7e"
+  },
+  {
+    "lecture": 8,
+    "filename": "Lecture 8. Maintenance processes and models (2025).pdf",
+    "slides": 50,
+    "sha256": "24246cc70690bbd4eaa29bcbf7a30e4d255578119c71a215c806d48a2d407000"
+  },
+  {
+    "lecture": 9,
+    "filename": "Lecture 9. Configuration management and version control (2026).pdf",
+    "slides": 44,
+    "sha256": "143a312cf9f9155a588c5b182bcdc136c58be5a1f94e99f691c8c4b40e9710ae"
+  },
+  {
+    "lecture": 10,
+    "filename": "Lecture 10. Program understanding (2026).pdf",
+    "slides": 42,
+    "sha256": "e16118731964fdfe367da35847fe2452b5d86c92273137acd5c342bd90334e64"
+  },
+  {
+    "lecture": 11,
+    "filename": "Lecture 11. Software reviews and inspections (2026).pdf",
+    "slides": 37,
+    "sha256": "92772c793c968d72c06f462b23725303279ad66ddeac8592fec0c51f548c70e4"
+  },
+  {
+    "lecture": 12,
+    "filename": "Lecture 12. Sustainability in Maintenance (2026).pdf",
+    "slides": 50,
+    "sha256": "beb0832434bc5368aa6cdae8f143528f14bb188e343fe5a5adc85b6652e0dc88"
+  }
+]
